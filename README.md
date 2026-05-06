@@ -60,8 +60,8 @@
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanad-hasan&repo=Tawasol&theme=tokyonight&hide_border=true&bg_color=000000&title_color=00fff7&icon_color=00fff7" />
 </a>
 
-<a href="https://github.com/mohanad-hasan/Prayer-Times">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanad-hasan&repo=Prayer-Times&theme=tokyonight&hide_border=true&bg_color=000000&title_color=00fff7&icon_color=00fff7" />
+<a href="https://github.com/mohanad-hasan/PrayerTimes_Challenge">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanad-hasan&repo=PrayerTimes_Challenge&theme=tokyonight&hide_border=true&bg_color=000000&title_color=00fff7&icon_color=00fff7" />
 </a>
 
 </p>
