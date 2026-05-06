@@ -52,11 +52,39 @@
 
 ---
 
-### 🚀 Projects (Coming Soon...)
+### 🚀 Projects
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=3000&pause=1000&color=00FFF7&center=true&vCenter=true&width=500&lines=Projects+will+be+added+soon...;Stay+tuned+%F0%9F%94%A5" />
+
+<a href="https://github.com/mohanad-hasan/Tawasol">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanad-hasan&repo=Tawasol&theme=tokyonight&hide_border=true&bg_color=000000&title_color=00fff7&icon_color=00fff7" />
+</a>
+
+<a href="https://github.com/mohanad-hasan/Prayer-Times">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohanad-hasan&repo=Prayer-Times&theme=tokyonight&hide_border=true&bg_color=000000&title_color=00fff7&icon_color=00fff7" />
+</a>
+
 </p>
+
+<p align="center">
+
+<b>🔗 TAWASOL - Social Media App</b><br/>
+📝 Posts system (Create / Edit / Delete)<br/>
+💬 Comments & interaction<br/>
+🔐 Authentication (Login / Register)<br/>
+👤 Profile page<br/>
+⚡ HTML, CSS, JavaScript, Bootstrap & Axios<br/>
+
+<br/>
+
+<b>🕌 Prayer Times Challenge</b><br/>
+⏰ Daily prayer times<br/>
+🌍 API-based location<br/>
+📱 Responsive UI<br/>
+🧠 Time logic & API handling<br/>
+
+</p>
+
 
 ---
 
